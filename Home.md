@@ -1,6 +1,5 @@
 ## AceCounter Plus Web Script 가이드 입니다.
 
-***
 * 분석스크립트 안내
 * 공통스크립트 설치
 * 환경변수 설정
