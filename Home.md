@@ -1,8 +1,8 @@
-## AceCounter+ Script 설치 가이드 Wiki 입니다.
+## AceCounter Plus Script 설치 가이드 Wiki 입니다.
 
-* AceCounter+ 서비스 이용고객의 스크립트 설치 가이드 페이지입니다.
-* 해당 가이드가 설명하는 스크립트는 AceCounter+ 서비스를 이용하시면 제공받으실 수 있습니다.
-* AceCounter+ 서비스 이용은 https://new.acecounter.com 을 방문후 회원가입 및 로그인이 필요합니다.
+* AceCounter Plus 서비스 이용고객의 스크립트 설치 가이드 페이지입니다.
+* 해당 가이드가 설명하는 스크립트는 AceCounter Plus 서비스를 이용하시면 제공받으실 수 있습니다.
+* AceCounter Plus 서비스 이용은 https://new.acecounter.com 을 방문후 회원가입 및 로그인이 필요합니다.
 
 
 [1. 압축해제 및 파일설명](https://github.com/nhnent/ace.guide.script/wiki/1.-%EC%95%95%EC%B6%95%ED%95%B4%EC%A0%9C-%EB%B0%8F-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EB%AA%85)
