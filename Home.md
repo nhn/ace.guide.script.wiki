@@ -1,4 +1,4 @@
-## AceCounter Plus Script 가이드 Wiki 입니다.
+## AceCounter Plus 분석스크립트 가이드 Wiki 입니다.
 
 * AceCounter Plus 서비스 이용고객의 스크립트 설치 가이드 페이지입니다.
 * 해당 가이드가 설명하는 스크립트는 AceCounter Plus 서비스를 이용하시면 제공받으실 수 있습니다.
