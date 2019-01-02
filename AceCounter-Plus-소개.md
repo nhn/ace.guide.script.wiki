@@ -5,7 +5,7 @@ AceCounter Plus Script는 웹 사이트 이용자들의 행동 패턴과 환경�
 ## 서비스 구조  
 AceCounter Plus의 서비스 구조입니다. 웹 브라우저 환경의 데이터 수집/분석을 제공합니다.
 <p align="center">
-<img src="./assets/introduce_webStruct.png"/>
+<img src="./assets/introduce_struct.png"/>
 </p>
 
 ## 서비스 신청
