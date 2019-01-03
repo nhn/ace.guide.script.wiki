@@ -7,4 +7,5 @@
   * [4. 상품 환경변수 설정](https://github.com/nhnent/ace.guide.script/wiki/4.-%EC%83%81%ED%92%88-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95)
   * [5. 기타 페이지 설정](https://github.com/nhnent/ace.guide.script/wiki/5.-%EA%B8%B0%ED%83%80-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EC%A0%95)
   * [6. 가상페이지 설정](https://github.com/nhnent/ace.guide.script/wiki/6.-%EA%B0%80%EC%83%81%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%A4%EC%A0%95)
+  * [7. SPA 환경 설정](https://github.com/nhnent/ace.guide.script/wiki/SPA(Single-Page-Application)-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 * [FAQ](./FAQ)
