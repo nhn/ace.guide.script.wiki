@@ -2,7 +2,7 @@ SPA(Single Page Application) 환경 설정 가이드입니다.
 
 # 구성
 * [SPA(Single Page Application) 란?](./SPA(Single-Page-Application)-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95#spasingle-page-application-%EB%9E%80)
-* [수집 시 주의사항]()
+* [수집 시 주의사항](./SPA(Single-Page-Application)-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95#%EC%88%98%EC%A7%91-%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD)
     * [Web만 사용하는 경우](./SPA(Single-Page-Application)-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95#web%EB%A7%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EA%B2%BD%EC%9A%B0)
     * [Hybrid 어플리케이션 사용의 경우](./SPA(Single-Page-Application)-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95#hybrid-%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%82%AC%EC%9A%A9%EC%9D%98-%EA%B2%BD%EC%9A%B0)
 
