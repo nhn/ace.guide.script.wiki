@@ -1,7 +1,7 @@
 * [Home](./Home)
 * [AceCounter Plus 소개](./AceCounter-Plus-소개)
 * 설치 가이드
-  * [1 압축해제 및 파일설명](https://github.com/nhnent/ace.guide.script/wiki/1.-%EC%95%95%EC%B6%95%ED%95%B4%EC%A0%9C-%EB%B0%8F-%ED%8C%8C%EC%9D%BC-%EC%84%A4%EB%AA%85)
+  * [1 설치파일 다운로드](https://github.com/nhnent/ace.guide.script/wiki/1.-%EC%84%A4%EC%B9%98-%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
   * [2 공통스크립트 설치](https://github.com/nhnent/ace.guide.script/wiki/2.-%EA%B3%B5%ED%86%B5%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%84%A4%EC%B9%98)
   * [3 기능별 환경변수 설정](https://github.com/nhnent/ace.guide.script/wiki/3.-%EA%B8%B0%EB%8A%A5%EB%B3%84-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95)
   * [4 상품 환경변수 설정](https://github.com/nhnent/ace.guide.script/wiki/4.-%EC%83%81%ED%92%88-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95)
