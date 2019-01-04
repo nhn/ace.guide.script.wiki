@@ -1,4 +1,3 @@
-# AceCounter+ Script
 AceCounter+ Script는 javascript 기반의 로그분석 서비스 입니다.  
 웹페이지에 공통스크립트 노출만으로 쉽게 분석 결과를 모니터링 할 수 있습니다.
 > 주의 :  
