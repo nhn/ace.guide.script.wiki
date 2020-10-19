@@ -6,12 +6,12 @@ AceCounter+ Script는 javascript 기반의 로그분석 서비스 입니다.
 
 # 알림 (AceCounter+ 서비스 종료)
 * 서비스 종료 일정
- - 2020년 10월 15일 (목) : 신규 가입 및 서비스 추가, 연장 요근 결제 제한 
+ 1. 2020년 10월 15일 (목) : 신규 가입 및 서비스 추가, 연장 요근 결제 제한 
    (서비스 추가: 서비스 추가(사이트 / 모바일앱 분석), 뷰필터 추가, 통합 리포트 생성 신청 까지 모두 포함 됩니다.) 
 
- - 2020년 12월 31일 (목) : 에이스 카운터+ 서비스 종료 
+ 2. 2020년 12월 31일 (목) : 에이스 카운터+ 서비스 종료 
    
-   [공지 참조](https://new.acecounter.com/common/front/svcCenter/notice/detail?category=all&board_kind_cd=100&post_no=337) 
+   [서비스 종료 공지 참조](https://new.acecounter.com/common/front/svcCenter/notice/detail?category=all&board_kind_cd=100&post_no=337) 
 
 
 
