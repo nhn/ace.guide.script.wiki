@@ -4,6 +4,18 @@ AceCounter+ Script는 javascript 기반의 로그분석 서비스 입니다.
 > AceCounter+ 스크립트가 설치 되어 있는 페이지만 분석/수집이 가능합니다.  
 > 분석하고자 하는 사이트의 전체 페이지에 분석스크립트가 삽입될 수 있도록 설정해야 합니다.
 
+# 알림 (AceCounter+ 서비스 종료)
+* 서비스 종료 일정
+ - 2020년 10월 15일 (목) : 신규 가입 및 서비스 추가, 연장 요근 결제 제한 
+   (서비스 추가: 서비스 추가(사이트 / 모바일앱 분석), 뷰필터 추가, 통합 리포트 생성 신청 까지 모두 포함 됩니다.) 
+
+ - 2020년 12월 31일 (목) : 에이스 카운터+ 서비스 종료 
+   
+   [공지 참조](https://new.acecounter.com/common/front/svcCenter/notice/detail?category=all&board_kind_cd=100&post_no=337) 
+
+
+
+
 # 환경
 AceCounter+ Script는 ECMAScript5 환경에 최적화 되어있습니다.  
 * [ECMAScript5 브라우저 별 적용사항 확인](http://kangax.github.io/compat-table/es5/)  
